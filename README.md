@@ -1,59 +1,33 @@
 # FamilyCalendar
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.4.
+## 📌 Description
+This project is a shared calendar application designed for couples and families.  
+It allows users to manage personal and shared events, store memories, and organize daily life together.
 
-## Development server
+## 👥 Group Members
+- Bisakal Tomiris
+- Baidildanov Almansur
+- Kospan Ulan
 
-To start a local development server, run:
+## ⚙️ Technologies
+### Frontend:
+- Angular
+- TypeScript
+- HTML/CSS
 
-```bash
-ng serve
-```
+### Backend:
+- Python (Django)
+- PostgreSQL
+- MinIO (for file storage / CDN)
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## 🚀 Features
+- 📅 Personal events for each user
+- 👨‍👩‍👧 Shared events (family/couple plans)
+- 🖼 Add photos after events (memories)
+- 🏷 Tagging events (date, dinner, trip, etc.)
+- 🔍 Event filtering by tags
+- 🖼 Photo gallery by event type
 
-## Code scaffolding
+## 🧠 Project Idea
+The goal is to create not just a calendar, but a memory-sharing platform where users can plan events and store meaningful moments together.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
